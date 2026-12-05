@@ -22,3 +22,5 @@ Go to [about:debugging#/runtime/this-firefox](about:debugging#/runtime/this-fire
 ## How to use
 
 The extension works only on `leetcode.com/problems/*` pages. Just click on the extension icon, it will open the required NeetCode.io solution in a new tab.
+
+<img src="usage.gif">
