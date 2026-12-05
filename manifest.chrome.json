@@ -4,8 +4,10 @@
   "version": "1.0.0",
   "description": "Direct NeetCode.io solutions for every LeetCode problem.",
   "permissions": ["activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
   "action": {
-    "default_popup": "popup.html",
     "default_title": "Neetly"
   }
 }
