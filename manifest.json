@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Neetly",
+  "version": "1.0.0",
+  "description": "Direct NeetCode.io solutions for every LeetCode problem.",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Neetly"
+  }
+}
